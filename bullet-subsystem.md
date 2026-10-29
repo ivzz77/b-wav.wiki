@@ -1,3 +1,6 @@
+
+<img width="1226" height="468" alt="image" src="https://github.com/user-attachments/assets/53a73267-7224-4e00-a51d-a43ddf19a765" />
+
 ## current implementation (magical)
 * bullets are divided into the sprite and their position and angle
 * bullet positions are determined through the Piecewise system, which allows the trajectory of bullets to be rolled back given any arbitrary time
@@ -5,13 +8,22 @@
 * hitboxes are just considered by reusing the piecewise system for determining size and if its active
 * under this system, no inheritance exists. everything is just a function composition : )
 
+## integration w/ other systems
+* rendering
+    * implemented. currently supported by basically checking when the number of active bullets change, and it knows when to despawn or reuse a bullet
+* physics
+    * not implemented. will be created through checking the active bullet list though
+* networking
+    * not implemented. should be chill to request though, just make sure to query given the client timer
+
 ## considerations
 * we originally considered an actual command system for this, but it could not fully capture the same functionality without extending the rest of the subsystem
     * think of making a bullet pattern that circles around, setting velocities and such would not work easily without extending the core functionality
     * however, evaluate would look roughly the same as the piecewise function system, just more limited
 
 ## todos
-* fixed point math
+* fixed point math. currently, it's floating point.
+
 
 ## fields & class heirarchy
 should `extend`  generic 2d obj for our own fixed point physics engine \
