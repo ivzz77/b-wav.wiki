@@ -1,3 +1,18 @@
+## current implementation (magical)
+* bullets are divided into the sprite and their position and angle
+* bullet positions are determined through the Piecewise system, which allows the trajectory of bullets to be rolled back given any arbitrary time
+* the Piecewise system is more functional styled, you compose bullet trajectories by combining functions (we'll soon have a class of utility functions that just solely return back function compositions to mess around with)
+* hitboxes are just considered by reusing the piecewise system for determining size and if its active
+* under this system, no inheritance exists. everything is just a function composition : )
+
+## considerations
+* we originally considered an actual command system for this, but it could not fully capture the same functionality without extending the rest of the subsystem
+    * think of making a bullet pattern that circles around, setting velocities and such would not work easily
+    * however, evaluate would look roughly the same as the piecewise function system, just more limited
+
+## todos
+* fixed point math
+
 ## fields & class heirarchy
 should `extend`  generic 2d obj for our own fixed point physics engine \
 -> contains position, velocity, sprite
