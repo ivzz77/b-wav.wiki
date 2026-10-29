@@ -7,7 +7,7 @@
 
 ## considerations
 * we originally considered an actual command system for this, but it could not fully capture the same functionality without extending the rest of the subsystem
-    * think of making a bullet pattern that circles around, setting velocities and such would not work easily
+    * think of making a bullet pattern that circles around, setting velocities and such would not work easily without extending the core functionality
     * however, evaluate would look roughly the same as the piecewise function system, just more limited
 
 ## todos
