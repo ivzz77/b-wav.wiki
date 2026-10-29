@@ -20,6 +20,9 @@
 * we originally considered an actual command system for this, but it could not fully capture the same functionality without extending the rest of the subsystem
     * think of making a bullet pattern that circles around, setting velocities and such would not work easily without extending the core functionality
     * however, evaluate would look roughly the same as the piecewise function system, just more limited
+* when creating this system, my first draft was actually making an interval tree
+    * however, once i implemented it, i realized that this could not work well in real time. it was recursive and would actually cost significantly more time to update each bullet
+    * so instead, i just bin the intervals instead. i accept that its not a perfect solution, but we can discard the intervals easily, and has really nice data locality.
 
 ## todos
 * fixed point math. currently, it's floating point.
