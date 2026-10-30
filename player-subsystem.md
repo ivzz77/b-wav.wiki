@@ -1,5 +1,5 @@
 ## player movement
-* we'll specify that the timestamps can be variable, each snapshot basically turns into an interval of what inputs were held or not (basically subticking the movement LOOL)
+* we'll specify that the timestamps can be variable, each snapshot basically turns into an interval of what inputs were held or not (basically subticking the movement...)
 * movement speed: 1x multiplier by default, 0.2x focusing, 0.4x attacking
 
 ## collision stuff
